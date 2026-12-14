@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incident-timeline"
+version = "1.0.0"
+description = "Merge logs from several sources into one incident timeline and report"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["tzdata; platform_system == 'Windows'"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+irtimeline = "irtimeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["tools"]

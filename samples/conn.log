@@ -1,0 +1,5 @@
+{"ts": 1794273000.0, "id.orig_h": "10.0.5.20", "id.orig_p": 40600, "id.resp_h": "10.0.5.30", "id.resp_p": 5432, "proto": "tcp", "orig_bytes": 180000000, "resp_bytes": 4096}
+{"ts": 1794273100.0, "id.orig_h": "10.0.5.20", "id.orig_p": 40700, "id.resp_h": "192.0.2.200", "id.resp_p": 443, "proto": "tcp", "orig_bytes": 48000, "resp_bytes": 4096}
+{"ts": 1794276200.0, "id.orig_h": "10.0.5.20", "id.orig_p": 40800, "id.resp_h": "198.51.100.40", "id.resp_p": 80, "proto": "tcp", "orig_bytes": 900, "resp_bytes": 4096}
+{"ts": 1794277900.0, "id.orig_h": "10.0.5.20", "id.orig_p": 40500, "id.resp_h": "198.51.100.40", "id.resp_p": 443, "proto": "tcp", "orig_bytes": 190000000, "resp_bytes": 4096}
+{"ts": 1794278300.0, "id.orig_h": "10.0.5.20", "id.orig_p": 40900, "id.resp_h": "198.51.100.40", "id.resp_p": 443, "proto": "tcp", "orig_bytes": 85000000, "resp_bytes": 4096}
